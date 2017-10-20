@@ -9,3 +9,5 @@ Chromeでのみ動作
 - 
 - 
 [グーグル](http://google.com)
+### 診断結果
+[こちら](Results)
