@@ -8,3 +8,4 @@ Chromeでのみ動作
 - 
 - 
 - 
+[グーグル](http://google.com)
